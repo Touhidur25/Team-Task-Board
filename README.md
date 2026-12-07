@@ -2,10 +2,7 @@
 
 A real-time Kanban board (mini Trello) built with **React** and **Supabase**. Teams can create boards, invite members with roles, drag tasks between columns, attach files, and comment, with every change syncing live across users.
 
-**Live demo:** https://YOUR-APP.vercel.app
-**Demo accounts:** `demo1@example.com` / `YOUR_PASSWORD` · `demo2@example.com` / `YOUR_PASSWORD`
-
-![Board screenshot](./screenshots/board.png)
+**Live demo:** [https://YOUR-APP.vercel.app](https://team-task-board-cyan.vercel.app/login)
 
 ## Features
 
