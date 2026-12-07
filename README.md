@@ -31,12 +31,6 @@ A real-time Kanban board (mini Trello) built with **React** and **Supabase**. Te
 
 **Realtime**: the client subscribes to `postgres_changes` filtered by `board_id`. Realtime respects RLS, so users only receive events for rows they are allowed to read. Presence tracks who has a board open.
 
-## Data model
-
-```
-profiles ──< board_members >── boards ──< columns ──< tasks ──< comments
-                                   └────────────────────< attachments
-```
 
 Full schema, policies and triggers: [`supabase/schema.sql`](./supabase/schema.sql)
 
